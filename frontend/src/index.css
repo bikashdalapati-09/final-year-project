@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#FAF8F5] text-stone-900 antialiased selection:bg-orange-200 selection:text-orange-950;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-editorial {
+  font-family: "Instrument Serif", "Georgia", "Times New Roman", serif;
+}
